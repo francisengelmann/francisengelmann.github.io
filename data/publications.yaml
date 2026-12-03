@@ -4,6 +4,7 @@
   year: 2027
   paper: "https://arxiv.org/abs/2603.29798"
   project: "https://sceneteract.github.io/"
+  code: "https://github.com/leopoldmaillard/sceneteract"
   teaser: "teasers/teaser_sceneteract.jpg"
 
 - title: "SuperFlex: Deformable Superquadrics for Point Cloud Decomposition"
