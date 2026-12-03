@@ -1,3 +1,11 @@
+- title: "SceneTeract: Probing and Improving Agent-Aware Activity Reasoning in 3D Indoor Scenes"
+  authors: "Léopold Maillard, Francis Engelmann, Tom Durand, Boxiao Pan, Yang You, Leonidas Guibas, Maks Ovsjanikov"
+  conference: "3DV"
+  year: 2027
+  paper: "https://arxiv.org/abs/2603.29798"
+  project: "https://sceneteract.github.io/"
+  teaser: "teasers/teaser_sceneteract.jpg"
+
 - title: "SuperFlex: Deformable Superquadrics for Point Cloud Decomposition"
   authors: "Gabriel Tavernini*, Elisabetta Fedele*, Tiago Novello, Leonidas Guibas, Marc Pollefeys, Francis Engelmann"
   conference: "ECCV"
